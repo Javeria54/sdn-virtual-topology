@@ -2,7 +2,8 @@
 
 The same small network built in two ways: by hand with Linux network namespaces and Open vSwitch, and with Mininet controlled by an ONOS SDN controller. Connectivity and throughput are measured with `ping` and `iperf`.
 
-Group project by **Javeria Kaleem** and **Maheen Sabir**, University of Pisa.
+Group project by **Javeria Kaleem** and **Maheen Sabir** 
+[https://github.com/Maheen-Sabir], University of Pisa.
 
 ## Topology
 
